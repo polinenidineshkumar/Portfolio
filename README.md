@@ -9,7 +9,7 @@ This is a personal portfolio website for Polineni Dinesh Kumar, an AI & Data Sci
 - **Hero Section**: Introduction with call-to-action buttons.
 - **About Me**: Personal background and goals.
 - **Education**: Academic qualifications from SSC to B.Tech.
-- **Skills**: Technical skills including Python, C, HTML, CSS, JavaScript, and Problem Solving.
+- **Skills**: Technical skills including Python, C Programming, HTML, CSS, Basic JavaScript, and Problem Solving.
 - **Projects**: Showcase of key projects like ATS Resume Score Checker and Password Generator.
 - **Certifications**: List of internships and simulations completed.
 - **Contact**: Email, LinkedIn, and GitHub links.
